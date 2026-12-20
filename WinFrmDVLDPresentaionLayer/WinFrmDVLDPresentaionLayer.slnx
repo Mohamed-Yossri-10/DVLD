@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../clsBusinessLayer/clsBusinessLayer.csproj" Id="a30fd0e5-acb3-4385-bd19-97002edb0837" />
+  <Project Path="../clsDataAccessLayer/clsDataAccessLayer.csproj" Id="c2957374-1f74-4145-b89d-c4771a602ef2" />
+  <Project Path="WinFrmDVLDPresentaionLayer.csproj" Id="423afecd-a792-46a4-8fec-4dbe483b5cf6" />
+</Solution>
