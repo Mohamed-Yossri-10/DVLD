@@ -11,6 +11,7 @@ using System.Windows.Forms;
 
 namespace WinFrmDVLDPresentaionLayer.People.Controller
 {
+    // should be Review this lesson important   Manage People: Person Card With Filter Control
     public partial class ctrlPersonCardWithFilter : UserControl
     {
         public event Action<int> OnPersonSelected;

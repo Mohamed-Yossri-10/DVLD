@@ -19,6 +19,15 @@ namespace WinFrmDVLDPresentaionLayer.People
             ctrlPersonCard1.LoadPersonInfo(PersonID);
         }
 
-        
+        public frmShowPersonInfo(string NationalNumber)
+        {
+            InitializeComponent();
+            ctrlPersonCard1.LoadPersonInfo(NationalNumber);
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
