@@ -72,7 +72,7 @@ namespace WinFrmDVLDPresentaionLayer.People.Controller
             pbPersonPhoto.Image = Resources.Male_512;
 
         }
-        public void _LoadPersonInfo(int PersonID)
+        public void LoadPersonInfo(int PersonID)
         {
             _Person = clsPerson.Find(PersonID);
             if (_Person == null)
@@ -86,7 +86,7 @@ namespace WinFrmDVLDPresentaionLayer.People.Controller
                 _FillPersonData();
             }
         }
-        public void _LoadPersonInfo(string NationalNo)
+        public void LoadPersonInfo(string NationalNo)
         {
             _Person = clsPerson.Find(NationalNo);
             if (_Person == null)

@@ -16,7 +16,7 @@ namespace WinFrmDVLDPresentaionLayer.People
         public frmShowPersonInfo(int PersonID)
         {
             InitializeComponent();
-            ctrlPersonCard1._LoadPersonInfo(PersonID);
+            ctrlPersonCard1.LoadPersonInfo(PersonID);
         }
 
         
