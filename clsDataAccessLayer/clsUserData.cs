@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
@@ -199,15 +200,6 @@ namespace clsDataAccessLayer
             }
 
 
-
-
-
-
-
-
-
-
-
             return ( rowsAffected >0);
         }
 
@@ -331,5 +323,33 @@ namespace clsDataAccessLayer
             return (RowIsAfected > 0);
         }
 
+        public static DataTable GetAllUsers()
+        {
+            DataTable dt = new DataTable();
+            SqlConnection connection = new SqlConnection(clsDataSetting.connection);
+            string query = @"select Users.UserName,Users.PersonID ,Users.UserName,Users.Password,Users.IsActive
+                from Users ";
+            SqlCommand command = new SqlCommand(query, connection);
+            try
+            {
+                connection.Open();
+                SqlDataReader reader = command.ExecuteReader();
+                if (reader.HasRows)
+                {
+
+                    dt.Load(reader);
+
+                }
+                reader.Close();
+
+            }catch(Exception ex)
+            {
+                MessageBox.Show( ex.Message);
+            }finally
+            {
+                connection.Close();
+            }
+            return dt;
+        }
     }
 }
