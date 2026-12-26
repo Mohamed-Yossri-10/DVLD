@@ -225,5 +225,15 @@ namespace WinFrmDVLDPresentaionLayer.People
 
             lblRecordsCount.Text = dgvPeople.Rows.Count.ToString();
         }
+
+        private void cbFilterBy_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            txtFilter.Visible = (cbFilterBy.Text != "None");
+            if (txtFilter.Visible)
+            {
+                txtFilter.Text = "";
+                txtFilter.Focus();
+            }
+        }
     }
 }

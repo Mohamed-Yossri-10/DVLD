@@ -46,6 +46,7 @@
     <Compile Include="clsAppTypesData.cs" />
     <Compile Include="clsCountryData.cs" />
     <Compile Include="clsManageTestTypesData.cs" />
+    <Compile Include="clsUserData.cs" />
     <Compile Include="DataSetting.cs" />
     <Compile Include="clsPersonData.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
