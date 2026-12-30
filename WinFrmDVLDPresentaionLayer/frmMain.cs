@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using WinFrmDVLDPresentaionLayer.Applications;
 using WinFrmDVLDPresentaionLayer.People;
+using WinFrmDVLDPresentaionLayer.User;
 
 namespace WinFrmDVLDPresentaionLayer.MainScreen
 {
@@ -43,6 +44,13 @@ namespace WinFrmDVLDPresentaionLayer.MainScreen
         {
           //  frmNewLocalLicense frm = new frmNewLocalLicense();
            // frm.ShowDialog();
+        }
+
+        private void userToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+            frmListUser frm = new frmListUser();
+            frm.Show();
         }
     }
 }
